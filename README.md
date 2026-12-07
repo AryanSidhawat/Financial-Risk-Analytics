@@ -18,7 +18,8 @@ Matplotlib) and Power BI.
 
 ## Dashboard
 ![Executive](documentation/images/page1_executive.png)
-(add the other three images)
+![Executive](documentation/images/page2_credit.png)
+![Executive](documentation/images/page3_market_liquidity.png)
 
 ## Key results
 - Total exposure 5.84bn, outstanding 3.30bn, default rate 5.25%
