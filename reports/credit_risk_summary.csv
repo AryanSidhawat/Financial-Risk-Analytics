@@ -1,0 +1,11 @@
+Metric,Value
+Total loans,2000.0
+Total exposure,5842332000.0
+Total outstanding balance,3304558142.79
+Defaulted loans,105.0
+"Default rate (by count, %)",5.25
+Overdue loans,137.0
+High-risk loans,245.0
+Total EAD,3304558142.79
+Total ECL,154239303.68
+ECL as % of EAD,4.67

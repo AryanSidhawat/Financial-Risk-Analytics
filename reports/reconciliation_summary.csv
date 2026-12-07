@@ -1,0 +1,12 @@
+Item,Value
+Loans in source,2000.0
+Loans in reporting (clean),1995.0
+Matched,1985.0
+Source only,15.0
+Reporting only,10.0
+Balance breaks (>= 1.00),30.0
+Rounding differences (< 1.00),5.0
+Rating mismatches,8.0
+Source total,3304558142.79
+Reporting total,3291329937.04
+Net variance,-13228205.75

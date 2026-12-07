@@ -1,0 +1,11 @@
+Limit_ID,Metric,Limit_Type,Limit_Value,Warning_Level,Owner,Actual,Status,Breach_Amount,Pct_Over_Limit,Severity
+L01,Corporate Loan share of outstanding balance (%),Max,40.0,36.0,Head of Credit Risk,47.88096513545138,Breach,7.880965135451383,19.702412838628458,High
+L02,Top 5 customers share of outstanding balance (%),Max,12.0,10.2,Head of Credit Risk,10.742004224815913,Warning,0.0,0.0,Low
+L03,Default rate by count (%),Max,5.0,4.5,Head of Credit Risk,5.25,Breach,0.25,5.0,Medium
+L04,Overdue balance share of outstanding balance (%),Max,8.0,6.8,Collections Manager,7.060019601380819,Warning,0.0,0.0,Low
+L05,High-risk (B/CCC) share of outstanding balance (%),Max,20.0,18.0,Head of Credit Risk,14.178970234259724,OK,0.0,0.0,
+L06,Equity share of market portfolio (%),Max,30.0,27.0,Head of Market Risk,34.17496352249247,Breach,4.174963522492469,13.916545074974895,High
+L07,95% one-day VaR (% of portfolio value),Max,0.75,0.6,Head of Market Risk,0.6532230338728495,Warning,0.0,0.0,Low
+L08,Maximum drawdown (% fall),Max,8.0,7.0,Head of Market Risk,6.497777468798516,OK,0.0,0.0,
+L09,Simplified LCR (%),Min,100.0,120.0,Treasurer,232.38,OK,0.0,0.0,
+L10,Lowest daily cash position (Rs.),Min,400000000.0,440000000.0,Treasurer,416636767.3599999,Warning,0.0,0.0,Low

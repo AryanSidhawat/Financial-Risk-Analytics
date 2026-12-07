@@ -1,0 +1,4 @@
+Asset,Level,Market_Value,Haircut
+Cash and central bank balances,Level 1,600000000.0,0.0
+Government securities,Level 1,250000000.0,0.0
+Corporate bonds (high quality),Level 2,120000000.0,0.15

@@ -1,0 +1,14 @@
+Parameter,Key,Value
+PD,AAA,0.01
+PD,AA,0.02
+PD,A,0.03
+PD,BBB,0.05
+PD,BB,0.09
+PD,B,0.14
+PD,CCC,0.2
+LGD,Home Loan,0.25
+LGD,Auto Loan,0.4
+LGD,Personal Loan,0.65
+LGD,Credit Card,0.75
+LGD,SME Loan,0.5
+LGD,Corporate Loan,0.45

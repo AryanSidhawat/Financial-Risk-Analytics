@@ -1,0 +1,9 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.vscode/
+*.tmp
+*.pbi
+~$*
+Financial_Risk_Dashboard_*BACKUP*.pbix

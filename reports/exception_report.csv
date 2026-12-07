@@ -1,0 +1,8 @@
+Limit_ID,Metric,Limit_Value,Actual,Status,Breach_Amount,Severity,Owner
+L01,Corporate Loan share of outstanding balance (%),40.0,47.88096513545138,Breach,7.880965135451383,High,Head of Credit Risk
+L02,Top 5 customers share of outstanding balance (%),12.0,10.742004224815913,Warning,0.0,Low,Head of Credit Risk
+L03,Default rate by count (%),5.0,5.25,Breach,0.25,Medium,Head of Credit Risk
+L04,Overdue balance share of outstanding balance (%),8.0,7.060019601380819,Warning,0.0,Low,Collections Manager
+L06,Equity share of market portfolio (%),30.0,34.17496352249247,Breach,4.174963522492469,High,Head of Market Risk
+L07,95% one-day VaR (% of portfolio value),0.75,0.6532230338728495,Warning,0.0,Low,Head of Market Risk
+L10,Lowest daily cash position (Rs.),400000000.0,416636767.3599999,Warning,0.0,Low,Treasurer

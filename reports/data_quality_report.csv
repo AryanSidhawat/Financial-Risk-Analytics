@@ -1,0 +1,8 @@
+Check,Count
+Exact duplicate rows removed,20
+Product_Type names standardised,30
+Missing Credit_Rating,25
+Negative Outstanding_Balance,15
+Outstanding_Balance above Exposure_Amount,1
+Negative Days_Past_Due,0
+Default_Flag inconsistent with Payment_Status,0

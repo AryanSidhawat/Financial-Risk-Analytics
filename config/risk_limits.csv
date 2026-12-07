@@ -1,0 +1,11 @@
+Limit_ID,Metric,Limit_Type,Limit_Value,Warning_Level,Owner
+L01,Corporate Loan share of outstanding balance (%),Max,40.0,36.0,Head of Credit Risk
+L02,Top 5 customers share of outstanding balance (%),Max,12.0,10.2,Head of Credit Risk
+L03,Default rate by count (%),Max,5.0,4.5,Head of Credit Risk
+L04,Overdue balance share of outstanding balance (%),Max,8.0,6.8,Collections Manager
+L05,High-risk (B/CCC) share of outstanding balance (%),Max,20.0,18.0,Head of Credit Risk
+L06,Equity share of market portfolio (%),Max,30.0,27.0,Head of Market Risk
+L07,95% one-day VaR (% of portfolio value),Max,0.75,0.6,Head of Market Risk
+L08,Maximum drawdown (% fall),Max,8.0,7.0,Head of Market Risk
+L09,Simplified LCR (%),Min,100.0,120.0,Treasurer
+L10,Lowest daily cash position (Rs.),Min,400000000.0,440000000.0,Treasurer

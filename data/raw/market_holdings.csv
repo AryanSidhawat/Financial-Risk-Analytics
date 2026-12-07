@@ -1,0 +1,7 @@
+Holding_ID,Asset_Class,Instrument,Quantity,Currency
+H01,Equity,Equity_Index_Fund,20000,INR
+H02,Equity,Large_Cap_Stock,40000,INR
+H03,Government Bond,Govt_Bond_Fund,300000,INR
+H04,Corporate Bond,Corp_Bond_Fund,150000,INR
+H05,Foreign Exchange,USD_INR,150000,USD
+H06,Commodity,Gold_per_gram,2500,INR

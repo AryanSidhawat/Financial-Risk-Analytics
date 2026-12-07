@@ -1,0 +1,144 @@
+Loan_ID,Planted_Issue
+L00557,Balance mismatch (material)
+L01857,Balance mismatch (material)
+L01404,Balance mismatch (material)
+L01035,Balance mismatch (material)
+L00586,Balance mismatch (material)
+L00091,Balance mismatch (material)
+L00905,Balance mismatch (material)
+L00190,Balance mismatch (material)
+L01106,Balance mismatch (material)
+L00725,Balance mismatch (material)
+L00668,Balance mismatch (material)
+L01801,Balance mismatch (material)
+L01203,Balance mismatch (material)
+L01129,Balance mismatch (material)
+L01844,Balance mismatch (material)
+L00116,"Balance mismatch (rounding, under 1.00)"
+L00102,"Balance mismatch (rounding, under 1.00)"
+L01737,"Balance mismatch (rounding, under 1.00)"
+L00967,"Balance mismatch (rounding, under 1.00)"
+L01983,"Balance mismatch (rounding, under 1.00)"
+L00745,Credit rating mismatch
+L01481,Credit rating mismatch
+L00759,Credit rating mismatch
+L01790,Credit rating mismatch
+L00984,Credit rating mismatch
+L00568,Credit rating mismatch
+L00195,Credit rating mismatch
+L00761,Credit rating mismatch
+L01850,Missing Credit_Rating
+L01942,Missing Credit_Rating
+L01039,Missing Credit_Rating
+L00563,Missing Credit_Rating
+L00372,Missing Credit_Rating
+L01650,Missing Credit_Rating
+L00168,Missing Credit_Rating
+L00214,Missing Credit_Rating
+L01458,Missing Credit_Rating
+L01301,Missing Credit_Rating
+L01192,Missing Credit_Rating
+L00359,Missing Credit_Rating
+L00768,Missing Credit_Rating
+L00461,Missing Credit_Rating
+L00751,Missing Credit_Rating
+L00760,Missing Credit_Rating
+L01569,Missing Credit_Rating
+L00592,Missing Credit_Rating
+L01307,Missing Credit_Rating
+L00099,Missing Credit_Rating
+L01635,Missing Credit_Rating
+L01605,Missing Credit_Rating
+L01750,Missing Credit_Rating
+L00669,Missing Credit_Rating
+L00551,Missing Credit_Rating
+L00930,Negative Outstanding_Balance (invalid)
+L01804,Negative Outstanding_Balance (invalid)
+L01667,Negative Outstanding_Balance (invalid)
+L00429,Negative Outstanding_Balance (invalid)
+L01751,Negative Outstanding_Balance (invalid)
+L01584,Negative Outstanding_Balance (invalid)
+L00272,Negative Outstanding_Balance (invalid)
+L01180,Negative Outstanding_Balance (invalid)
+L01581,Negative Outstanding_Balance (invalid)
+L01021,Negative Outstanding_Balance (invalid)
+L00031,Negative Outstanding_Balance (invalid)
+L01072,Negative Outstanding_Balance (invalid)
+L01899,Negative Outstanding_Balance (invalid)
+L01128,Negative Outstanding_Balance (invalid)
+L01246,Negative Outstanding_Balance (invalid)
+L01390,Product_Type lowercase
+L00157,Product_Type lowercase
+L00579,Product_Type lowercase
+L01282,Product_Type lowercase
+L01402,Product_Type lowercase
+L01920,Product_Type lowercase
+L00364,Product_Type lowercase
+L01251,Product_Type lowercase
+L00873,Product_Type lowercase
+L01239,Product_Type lowercase
+L00412,Product_Type lowercase
+L01529,Product_Type lowercase
+L00497,Product_Type lowercase
+L00389,Product_Type lowercase
+L00175,Product_Type lowercase
+L00650,Product_Type trailing space
+L00194,Product_Type trailing space
+L01641,Product_Type trailing space
+L00320,Product_Type trailing space
+L00664,Product_Type trailing space
+L00623,Product_Type trailing space
+L01957,Product_Type trailing space
+L00371,Product_Type trailing space
+L00048,Product_Type trailing space
+L01516,Product_Type trailing space
+L01305,Product_Type trailing space
+L00250,Product_Type trailing space
+L00267,Product_Type trailing space
+L00010,Product_Type trailing space
+L00861,Product_Type trailing space
+L00518,Missing from reporting (in source only)
+L01578,Missing from reporting (in source only)
+L00591,Missing from reporting (in source only)
+L00571,Missing from reporting (in source only)
+L01530,Missing from reporting (in source only)
+L01927,Missing from reporting (in source only)
+L00509,Missing from reporting (in source only)
+L01673,Missing from reporting (in source only)
+L00483,Missing from reporting (in source only)
+L00787,Missing from reporting (in source only)
+L00005,Missing from reporting (in source only)
+L01418,Missing from reporting (in source only)
+L00539,Missing from reporting (in source only)
+L01693,Missing from reporting (in source only)
+L00257,Missing from reporting (in source only)
+L09001,In reporting only (not in source)
+L09002,In reporting only (not in source)
+L09003,In reporting only (not in source)
+L09004,In reporting only (not in source)
+L09005,In reporting only (not in source)
+L09006,In reporting only (not in source)
+L09007,In reporting only (not in source)
+L09008,In reporting only (not in source)
+L09009,In reporting only (not in source)
+L09010,In reporting only (not in source)
+L00400,Exact duplicate row
+L00569,Exact duplicate row
+L00759,Exact duplicate row
+L00054,Exact duplicate row
+L01053,Exact duplicate row
+L01018,Exact duplicate row
+L00100,Exact duplicate row
+L01024,Exact duplicate row
+L00237,Exact duplicate row
+L00376,Exact duplicate row
+L00384,Exact duplicate row
+L00119,Exact duplicate row
+L01435,Exact duplicate row
+L00125,Exact duplicate row
+L01563,Exact duplicate row
+L01780,Exact duplicate row
+L00240,Exact duplicate row
+L00033,Exact duplicate row
+L00531,Exact duplicate row
+L01359,Exact duplicate row

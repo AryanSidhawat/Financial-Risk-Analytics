@@ -1,0 +1,22 @@
+Item,Value
+Customers,1000.0
+Source loans,2000.0
+Source total exposure,5842332000.0
+Source total outstanding balance,3304558142.79
+Source overdue loans,137.0
+Source defaulted loans,105.0
+Source default rate (%),5.25
+Payment rows,24000.0
+"Reporting rows (raw, incl. duplicates)",2015.0
+Exact duplicate rows planted,20.0
+Reporting rows after removing duplicates,1995.0
+Loans in source only (missing from reporting),15.0
+Loans in reporting only,10.0
+Loans in both (matched on Loan_ID),1985.0
+Missing Credit_Rating in reporting (planted),25.0
+Negative balances in reporting (planted),15.0
+Product_Type inconsistent names (planted),30.0
+Credit rating mismatches (planted),8.0
+Balance breaks of 1.00 or more (15 material + 15 negative),30.0
+Rounding differences under 1.00 (planted),5.0
+Reporting total outstanding after removing duplicates,3291329937.04
