@@ -26,7 +26,30 @@ Matplotlib) and Power BI.
 - 3 limit breaches, 4 warnings, 16 issues logged (11 open, 2 resolved)
 
 ## Project structure
-(paste your folder tree, one line per folder)
+Financial-Risk-Analytics/
+│
+├── config/
+│
+├── data/
+│   ├── processed/
+│   └── raw/
+│
+├── documentation/
+│
+├── notebooks/
+│
+├── powerbi/
+│
+├── reports/
+│
+├── scripts/
+│
+├── sql/
+│   └── risk_analysis_queries.sql
+│
+├── .gitignore
+├── README.md
+└── requirements.txt
 
 ## How to run
 1. Install Python 3.x
